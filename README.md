@@ -4,7 +4,7 @@
 Automated SLAM mapping and autonomous navigation experiments in ROS 2 Jazzy and Gazebo Harmonic.
 
 ## 1. Setup & Build
-In the workspace root (`ros2_ws_2`), build and source the workspace:
+In the workspace root (`ros2_hospital`), (any workspace folder) build and source the workspace:
 
 ```bash
 colcon build --symlink-install
@@ -12,20 +12,30 @@ source install/setup.bash
 ```
 
 ## 2. Run Mapping
+Mapping using SLAM Toolbox and frontier exploration ros2 (https://github.com/mertgulerx/frontier_exploration_ros2)
+
+
 Run the mapping script with a map number (integer):
 
 
 ```bash
-python3 /ros2_ws_2/scripts/run_mapping.py 1
+python3 /ros2_hospital/scripts/run_mapping.py 1
 ```
 
-* **Output:** Saved under `/ros2_ws_2/experiments/Mapping/M{index}`
+* **Output:** Saved under `/ros2_hospital/experiments/Mapping/M{index}`
+
+Note: To run under the same integer again, delete the entire folder first, otherwise it will show error.
+
+Change world map:
+1. Place SDF file in ros2_hospital/src/hospital_robot/worlds
+2. Go to ros2_hospital/src/hospital_robot/launch/hospital_world.launch.py
+3. Go to section 5, replace 'hospital_word.sdf' with other sdf
 
 ## 3. Run Navigation
 Run the navigation script by specifying the **scenario**, **saved map**, and **trial index**:
 
 ```bash
-python3 /ros2_ws_2/scripts/run_navigation.py --scenario B --map M1 --index 1
+python3 /ros2_hospital/scripts/run_navigation.py --scenario B --map M1 --index 1
 ```
 
 ### Arguments
@@ -40,13 +50,20 @@ python3 /ros2_ws_2/scripts/run_navigation.py --scenario B --map M1 --index 1
 ### Examples
 ```bash
 # Static obstacle scenario on Map M1, Trial 2
-python3 /ros2_ws_2/scripts/run_navigation.py --scenario S --map M1 --index 2
+python3 /ros2_hospital/scripts/run_navigation.py --scenario S --map M1 --index 2
 
 # Dynamic obstacle scenario on Map M2, Trial 1
-python3 /ros2_ws_2/scripts/run_navigation.py --scenario D --map M2 --index 1
+python3 /ros2_hospital/scripts/run_navigation.py --scenario D --map M2 --index 1
 
 # LiDAR + Camera scenario on Map M1, Trial 1
-python3 /ros2_ws_2/scripts/run_navigation.py --scenario LC --map M1 --index 1
+python3 /ros2_hospital/scripts/run_navigation.py --scenario LC --map M1 --index 1
 ```
 
-* **Output:** Saved under `/ros2_ws_2/experiments/{Navigation_Scenario_Type}/{index_map}`
+* **Output:** Saved under `/ros2_hospital/experiments/{Navigation_Scenario_Type}/{index_map}`
+
+Note: To run under the same scenario/map/integer combination again, delete the entire folder first, otherwise it will show error.
+
+Change world map:
+1. Place SDF file in ros2_hospital/src/hospital_robot/worlds
+2. Go to ros2_hospital/scripts/run_navigation.py
+3. Go to section D, replace 'hospital_word.sdf' with other sdf accordingly for different scenarios
