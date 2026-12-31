@@ -1,0 +1,4 @@
+t_start=15.264
+t_dest_arrived=82.353
+t_return_start=82.353
+t_end=147.395

@@ -1,0 +1,403 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-28-13-36-16-602077-LinuxUbuntu-249203
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [frontier_explorer-1]: process started with pid [249207]
+[frontier_explorer-1] [INFO] [1798464976.664856354] [frontier_explorer]: Control service is disabled by configuration
+[frontier_explorer-1] [INFO] [1798464976.666325661] [frontier_explorer]: Frontier explorer initialized with autostart=true, control_service_enabled=false, map '/map', global costmap '/global_costmap/costmap', local costmap '/local_costmap/costmap', frontier action 'navigate_to_pose'
+[frontier_explorer-1] [INFO] [1798464976.666342466] [frontier_explorer]: Decision-map config: optimization=true, sigma_s=2.00, sigma_r=30.00, dilation_radius=1, occ_threshold=65, min_frontier_size_cells=5, frontier_candidate_min_goal_distance_m=0.80, debug_outputs=disabled
+[frontier_explorer-1] [INFO] [1798464976.666349072] [frontier_explorer]: MRTSP config: solver='dp', dp_candidate_limit=12, dp_planning_horizon=8, sensor_effective_range_m=1.50, weight_distance_wd=1.50, weight_gain_ws=1.00, max_linear_speed_vmax=0.50, max_angular_speed_wmax=1.00
+[frontier_explorer-1] [INFO] [1798464976.666352677] [frontier_explorer]: Using post-goal settle config: enabled=false, post_goal_min_settle=1.50s, map_processing_rate_hz=1.00, all_frontiers_suppressed_behavior=return_to_start
+[frontier_explorer-1] [INFO] [1798464976.666356655] [frontier_explorer]: QoS config: map=[durability=transient_local,reliability=reliable,depth=1], costmap=[durability=volatile,reliability=reliable,depth=10], local_costmap=[durability=volatile,reliability=reliable,depth=10 (inherit reliability) (inherit depth)]
+[frontier_explorer-1] [INFO] [1798464976.666359594] [frontier_explorer]: Completion event enabled: topic='exploration_complete'
+[frontier_explorer-1] [INFO] [1798464991.836180543] [frontier_explorer]: Calibrated /map processing rate from startup samples: observed=0.20 Hz, configured=1.00 Hz, effective=0.20 Hz
+[frontier_explorer-1] [INFO] [1798464996.836574549] [frontier_explorer]: Recorded exploration start pose: (-0.00, -0.00)
+[frontier_explorer-1] [INFO] [1798464996.841898133] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(0.87, 0.06), dispatch=(0.83, 0.32), size=117
+[frontier_explorer-1] [INFO] [1798464996.842509314] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465000.243324672] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465000.245084924] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(0.87, 0.06), dispatch=(0.53, -0.53), size=113
+[frontier_explorer-1] [INFO] [1798465000.245420672] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465006.854095446] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(1.75, -0.62), dispatch=(1.77, -0.57), size=66
+[frontier_explorer-1] [INFO] [1798465006.854281273] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465014.254674506] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465014.265894633] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.01, -0.80), dispatch=(2.47, -0.87), size=46
+[frontier_explorer-1] [INFO] [1798465014.266273229] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465017.416759115] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465017.428815569] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(1.87, -1.58), dispatch=(1.82, -1.57), size=79
+[frontier_explorer-1] [INFO] [1798465017.429033385] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465023.569553688] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465023.582430154] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(1.92, -1.90), dispatch=(1.62, -2.29), size=81
+[frontier_explorer-1] [INFO] [1798465023.582697677] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465026.673085377] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465026.677458319] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(1.92, -1.90), dispatch=(2.07, -1.49), size=81
+[frontier_explorer-1] [INFO] [1798465026.677683205] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465031.874877007] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.25, -2.64), dispatch=(1.87, -2.63), size=97
+[frontier_explorer-1] [INFO] [1798465031.875107684] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465039.065562578] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465039.069833330] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.23, -2.66), dispatch=(2.22, -1.88), size=95
+[frontier_explorer-1] [INFO] [1798465039.070037223] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465045.860450201] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465045.876855794] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(3.16, -2.46), dispatch=(2.97, -2.64), size=106
+[frontier_explorer-1] [INFO] [1798465045.877062152] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465051.857502846] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(3.82, -2.47), dispatch=(3.72, -2.09), size=101
+[frontier_explorer-1] [INFO] [1798465051.857775802] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465057.208320834] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465057.232130170] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(4.45, -2.39), dispatch=(4.47, -2.05), size=86
+[frontier_explorer-1] [INFO] [1798465057.232395700] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465060.422777982] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465060.429241473] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(4.45, -2.37), dispatch=(3.97, -2.70), size=84
+[frontier_explorer-1] [INFO] [1798465060.429461786] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465066.868631215] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.75, -4.24), dispatch=(3.07, -4.00), size=88
+[frontier_explorer-1] [INFO] [1798465066.868865622] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465071.269329841] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465071.277328526] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.74, -4.13), dispatch=(2.32, -4.15), size=77
+[frontier_explorer-1] [INFO] [1798465071.277554399] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465075.827974027] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465075.854002332] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.79, -4.89), dispatch=(2.67, -4.89), size=69
+[frontier_explorer-1] [INFO] [1798465075.854220310] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465081.876277847] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.76, -5.94), dispatch=(2.97, -5.81), size=86
+[frontier_explorer-1] [INFO] [1798465081.876523150] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465085.277027799] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465085.286688024] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.76, -5.94), dispatch=(2.22, -6.01), size=86
+[frontier_explorer-1] [INFO] [1798465085.287234251] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465091.037470574] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465091.062059956] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.70, -6.99), dispatch=(2.72, -6.91), size=70
+[frontier_explorer-1] [INFO] [1798465091.062584968] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465096.891543732] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.93, -2.58), dispatch=(5.72, -2.83), size=94
+[frontier_explorer-1] [INFO] [1798465096.891761491] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465116.894975399] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.54, -2.74), dispatch=(6.42, -2.51), size=84
+[frontier_explorer-1] [INFO] [1798465116.895188328] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465120.595750697] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465120.605920154] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.50, -2.67), dispatch=(6.57, -3.31), size=75
+[frontier_explorer-1] [INFO] [1798465120.606157477] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465126.556823223] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465126.580864242] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.68, -4.39), dispatch=(5.37, -4.41), size=59
+[frontier_explorer-1] [INFO] [1798465126.581147413] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465131.876966887] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.66, -5.48), dispatch=(5.42, -5.41), size=106
+[frontier_explorer-1] [INFO] [1798465131.877190104] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465136.667535547] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465136.679525501] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.79, -5.28), dispatch=(6.22, -5.11), size=89
+[frontier_explorer-1] [INFO] [1798465136.679753648] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465141.871324891] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.69, -5.97), dispatch=(5.37, -5.96), size=73
+[frontier_explorer-1] [INFO] [1798465141.871537533] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465148.421997345] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465148.442490357] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.69, -6.26), dispatch=(6.27, -6.11), size=76
+[frontier_explorer-1] [INFO] [1798465148.442757283] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465155.143208338] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465155.163269559] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.08, -7.47), dispatch=(6.17, -7.46), size=127
+[frontier_explorer-1] [INFO] [1798465155.163529303] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465161.164061082] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465161.185449103] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.75, -7.75), dispatch=(6.77, -7.96), size=47
+[frontier_explorer-1] [INFO] [1798465161.185703455] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465165.736211842] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465165.774741441] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.84, -7.91), dispatch=(7.82, -7.96), size=54
+[frontier_explorer-1] [INFO] [1798465165.774946545] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465171.015387501] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465171.058065083] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.98, -7.85), dispatch=(8.07, -7.22), size=70
+[frontier_explorer-1] [INFO] [1798465171.058256826] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465176.008689597] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465176.050477067] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.59, -7.94), dispatch=(8.47, -8.18), size=81
+[frontier_explorer-1] [INFO] [1798465176.050702643] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465183.311228198] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465183.354952257] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.24, -7.93), dispatch=(9.22, -8.10), size=79
+[frontier_explorer-1] [INFO] [1798465183.355241631] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465188.305687030] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465188.350413584] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.78, -8.01), dispatch=(9.97, -8.12), size=85
+[frontier_explorer-1] [INFO] [1798465188.350633706] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465191.511154493] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465191.527657867] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.79, -8.03), dispatch=(9.37, -7.57), size=82
+[frontier_explorer-1] [INFO] [1798465191.527949458] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465196.891658697] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.98, -7.66), dispatch=(10.87, -7.47), size=89
+[frontier_explorer-1] [INFO] [1798465196.891848829] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465204.342265058] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465204.373883504] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.03, -7.60), dispatch=(11.37, -8.02), size=82
+[frontier_explorer-1] [INFO] [1798465204.374132645] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465208.974483421] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465209.007892598] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.99, -7.49), dispatch=(12.17, -7.67), size=71
+[frontier_explorer-1] [INFO] [1798465209.008101952] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465216.914870522] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.98, -7.14), dispatch=(12.92, -7.25), size=110
+[frontier_explorer-1] [INFO] [1798465216.915145413] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465220.365511262] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465220.387741180] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.95, -7.10), dispatch=(13.27, -6.60), size=102
+[frontier_explorer-1] [INFO] [1798465220.387940339] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465224.388348842] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465224.436981822] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.93, -6.08), dispatch=(12.62, -6.05), size=27
+[frontier_explorer-1] [INFO] [1798465224.437314105] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465229.647742283] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465229.693480927] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.90, -5.70), dispatch=(12.87, -5.76), size=29
+[frontier_explorer-1] [INFO] [1798465229.693712973] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465236.594076398] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465236.652886833] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(13.13, -4.95), dispatch=(13.27, -5.01), size=81
+[frontier_explorer-1] [INFO] [1798465236.653200019] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465246.886202000] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.01, -3.81), dispatch=(15.07, -3.86), size=71
+[frontier_explorer-1] [INFO] [1798465246.886399143] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465253.736828775] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465253.767129097] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.32, -3.91), dispatch=(12.37, -3.91), size=23
+[frontier_explorer-1] [INFO] [1798465253.767341843] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465264.127805566] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465264.159811914] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.21, -3.65), dispatch=(11.22, -3.71), size=92
+[frontier_explorer-1] [INFO] [1798465264.160061855] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465267.960479162] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465267.991927962] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.91, -2.73), dispatch=(10.92, -2.76), size=133
+[frontier_explorer-1] [INFO] [1798465267.992120999] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465273.342602731] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465273.379019489] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.06, -2.32), dispatch=(10.72, -2.06), size=67
+[frontier_explorer-1] [INFO] [1798465273.379226562] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465276.279761910] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465276.305951518] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.06, -2.32), dispatch=(11.22, -2.81), size=67
+[frontier_explorer-1] [INFO] [1798465276.306182755] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465281.897547345] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.01, -1.01), dispatch=(11.32, -1.16), size=106
+[frontier_explorer-1] [INFO] [1798465281.898049896] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465289.848508146] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465289.884464645] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.53, -0.60), dispatch=(11.62, -0.51), size=30
+[frontier_explorer-1] [INFO] [1798465289.884750816] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465292.785251521] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465292.823579049] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.04, 0.27), dispatch=(10.92, 0.14), size=106
+[frontier_explorer-1] [INFO] [1798465292.823800760] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465298.124198509] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465298.160437803] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.13, 0.83), dispatch=(10.97, 0.89), size=82
+[frontier_explorer-1] [INFO] [1798465298.160713800] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465303.161285812] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465303.202170296] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.10, 1.73), dispatch=(11.37, 1.54), size=96
+[frontier_explorer-1] [INFO] [1798465303.202468728] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465307.103039127] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465307.147655750] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.10, 1.93), dispatch=(12.07, 1.94), size=51
+[frontier_explorer-1] [INFO] [1798465307.147926237] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465310.648430618] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465310.680901448] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.09, 1.91), dispatch=(12.07, 1.94), size=44
+[frontier_explorer-1] [INFO] [1798465310.681225408] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465316.903551214] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.06, 2.99), dispatch=(11.17, 2.89), size=72
+[frontier_explorer-1] [INFO] [1798465316.903758639] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465326.922731659] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.70, 3.76), dispatch=(10.67, 3.69), size=136
+[frontier_explorer-1] [INFO] [1798465326.922919307] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465330.423382671] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465330.460186208] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.70, 3.76), dispatch=(10.27, 4.29), size=133
+[frontier_explorer-1] [INFO] [1798465330.460430669] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465333.260824110] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465333.325730513] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.40, 4.14), dispatch=(9.52, 4.34), size=86
+[frontier_explorer-1] [INFO] [1798465333.325929357] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465337.876384106] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465337.942853667] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.83, 4.26), dispatch=(8.87, 3.89), size=84
+[frontier_explorer-1] [INFO] [1798465337.943238737] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465342.393679235] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465342.468366304] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.06, 4.24), dispatch=(8.32, 4.49), size=95
+[frontier_explorer-1] [INFO] [1798465342.468580904] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465347.518998677] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465347.568895848] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.73, 4.28), dispatch=(7.62, 4.64), size=70
+[frontier_explorer-1] [INFO] [1798465347.569252860] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465350.969737352] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465351.016675963] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.73, 4.28), dispatch=(7.87, 3.84), size=70
+[frontier_explorer-1] [INFO] [1798465351.016923438] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465356.889840484] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.29, 4.33), dispatch=(7.37, 4.69), size=64
+[frontier_explorer-1] [INFO] [1798465356.890139396] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465363.590570728] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465363.660636735] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.14, 4.30), dispatch=(6.17, 3.84), size=128
+[frontier_explorer-1] [INFO] [1798465363.660805091] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465370.111144175] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465370.182435076] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.99, 4.35), dispatch=(6.17, 4.79), size=114
+[frontier_explorer-1] [INFO] [1798465370.182645202] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465376.928607197] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.08, 4.23), dispatch=(5.32, 4.49), size=91
+[frontier_explorer-1] [INFO] [1798465376.928850880] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465383.079344225] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465383.157558349] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(4.94, 4.32), dispatch=(4.97, 3.84), size=74
+[frontier_explorer-1] [INFO] [1798465383.157793887] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465387.508205263] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465387.592462290] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.79, 3.26), dispatch=(5.72, 3.44), size=45
+[frontier_explorer-1] [INFO] [1798465387.592682646] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465393.493131545] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465393.567117808] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.79, 3.11), dispatch=(6.27, 2.94), size=44
+[frontier_explorer-1] [INFO] [1798465393.567319343] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465396.467811520] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465396.536937928] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.79, 3.11), dispatch=(5.52, 3.39), size=44
+[frontier_explorer-1] [INFO] [1798465396.537162497] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465401.942372731] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.15, 1.81), dispatch=(4.87, 2.14), size=120
+[frontier_explorer-1] [INFO] [1798465401.942755405] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465407.793197194] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465407.874460532] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(4.92, 1.46), dispatch=(4.57, 1.44), size=112
+[frontier_explorer-1] [INFO] [1798465407.874668109] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465411.225091544] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465411.294108477] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(4.92, 1.46), dispatch=(5.47, 1.54), size=112
+[frontier_explorer-1] [INFO] [1798465411.294325304] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465418.694863257] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465418.773589478] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.00, 0.05), dispatch=(5.27, 0.14), size=96
+[frontier_explorer-1] [INFO] [1798465418.773798349] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465425.224218116] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465425.299612603] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.03, -0.12), dispatch=(4.77, -0.41), size=83
+[frontier_explorer-1] [INFO] [1798465425.300040606] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465429.150527375] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465429.228107062] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.19, -0.44), dispatch=(5.12, -0.41), size=45
+[frontier_explorer-1] [INFO] [1798465429.228326958] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465436.930691998] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.09, 1.56), dispatch=(7.07, 1.49), size=25
+[frontier_explorer-1] [INFO] [1798465436.930928888] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465443.881382414] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465443.962449835] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.92, 2.18), dispatch=(7.92, 2.09), size=78
+[frontier_explorer-1] [INFO] [1798465443.962703191] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465447.363178712] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465447.441473685] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(5.51, 6.37), dispatch=(5.32, 6.14), size=89
+[frontier_explorer-1] [INFO] [1798465447.441710397] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465466.989115106] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(4.13, 6.00), dispatch=(4.17, 6.09), size=24
+[frontier_explorer-1] [INFO] [1798465466.989306379] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465472.089775220] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465472.177576873] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(3.53, 6.06), dispatch=(3.47, 5.89), size=50
+[frontier_explorer-1] [INFO] [1798465472.177825037] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465475.578229889] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465475.649780504] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(3.15, 5.91), dispatch=(3.17, 5.84), size=9
+[frontier_explorer-1] [INFO] [1798465475.650064021] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465480.600480212] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465480.679515895] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.74, 7.42), dispatch=(2.72, 7.39), size=26
+[frontier_explorer-1] [INFO] [1798465480.679821369] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465485.030309055] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465485.109199197] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(3.50, 4.36), dispatch=(3.62, 4.49), size=67
+[frontier_explorer-1] [INFO] [1798465485.109412777] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465506.259776879] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465506.342301744] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(3.91, 4.01), dispatch=(3.92, 3.69), size=27
+[frontier_explorer-1] [INFO] [1798465506.342550245] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465509.243026347] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465509.323682899] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.74, 3.76), dispatch=(2.72, 3.84), size=95
+[frontier_explorer-1] [INFO] [1798465509.323905293] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465516.774423020] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465516.856099191] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.43, 3.03), dispatch=(2.37, 3.09), size=72
+[frontier_explorer-1] [INFO] [1798465516.856504851] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465521.916364437] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.16, 2.56), dispatch=(1.92, 2.54), size=79
+[frontier_explorer-1] [INFO] [1798465521.916648315] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465524.767154331] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465524.833745192] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(2.09, 1.99), dispatch=(2.37, 1.69), size=133
+[frontier_explorer-1] [INFO] [1798465524.833995173] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465530.384435949] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465530.448864073] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(1.86, 1.79), dispatch=(1.52, 1.79), size=94
+[frontier_explorer-1] [INFO] [1798465530.449060156] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465536.963686446] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(1.79, 1.43), dispatch=(1.82, 1.39), size=8
+[frontier_explorer-1] [INFO] [1798465536.963996617] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465543.224363122] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465543.328715896] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.99, -5.30), dispatch=(8.00, -5.32), size=165
+[frontier_explorer-1] [INFO] [1798465543.328941252] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465576.947410201] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.62, -2.51), dispatch=(8.51, -2.22), size=94
+[frontier_explorer-1] [INFO] [1798465576.947787856] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465591.920035005] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.06, -2.45), dispatch=(8.96, -2.62), size=71
+[frontier_explorer-1] [INFO] [1798465591.920313838] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465597.520824301] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465597.569166984] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.16, -2.45), dispatch=(9.66, -2.47), size=55
+[frontier_explorer-1] [INFO] [1798465597.569488176] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465604.219957007] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465604.317622505] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(9.36, -2.40), dispatch=(9.36, -2.47), size=13
+[frontier_explorer-1] [INFO] [1798465604.317885051] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465616.891879512] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(13.38, 2.17), dispatch=(13.21, 1.93), size=113
+[frontier_explorer-1] [INFO] [1798465616.892110118] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465641.957928313] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.99, 4.03), dispatch=(13.06, 4.04), size=37
+[frontier_explorer-1] [INFO] [1798465641.958148091] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465649.308611966] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465649.364710665] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(13.12, 4.23), dispatch=(13.16, 4.19), size=9
+[frontier_explorer-1] [INFO] [1798465649.364919555] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465655.765378990] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465655.816228999] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.91, 4.62), dispatch=(12.86, 4.54), size=39
+[frontier_explorer-1] [INFO] [1798465655.816422241] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465663.416912970] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465663.470923644] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.95, 4.57), dispatch=(12.86, 4.54), size=33
+[frontier_explorer-1] [INFO] [1798465663.471128281] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465670.021645699] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465670.072639774] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.91, 4.97), dispatch=(12.81, 4.94), size=39
+[frontier_explorer-1] [INFO] [1798465670.072952416] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465676.893660179] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.90, 5.11), dispatch=(12.76, 5.39), size=38
+[frontier_explorer-1] [INFO] [1798465676.894147096] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465680.594502196] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465680.649692814] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.78, 5.62), dispatch=(12.71, 5.64), size=11
+[frontier_explorer-1] [INFO] [1798465680.649958575] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465685.050442386] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465685.106496462] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(12.97, 6.46), dispatch=(12.66, 6.79), size=76
+[frontier_explorer-1] [INFO] [1798465685.106727234] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465690.257174108] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465690.317426022] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.12, 6.16), dispatch=(11.11, 6.19), size=202
+[frontier_explorer-1] [INFO] [1798465690.317721743] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465696.468285363] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465696.524782325] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.99, 5.55), dispatch=(11.06, 5.34), size=91
+[frontier_explorer-1] [INFO] [1798465696.525051269] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465706.964849355] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.56, 5.38), dispatch=(10.41, 5.50), size=39
+[frontier_explorer-1] [INFO] [1798465706.965151782] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465712.315659036] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465712.416885175] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(10.45, 5.32), dispatch=(10.51, 5.26), size=10
+[frontier_explorer-1] [INFO] [1798465712.417136992] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465717.517584704] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465717.575059303] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.10, 8.25), dispatch=(10.96, 8.06), size=81
+[frontier_explorer-1] [INFO] [1798465717.575307211] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465730.625816225] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465730.679518272] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(11.01, 8.30), dispatch=(11.66, 8.16), size=66
+[frontier_explorer-1] [INFO] [1798465730.679845622] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465735.580343454] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465735.681946516] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.82, 6.12), dispatch=(6.71, 6.21), size=36
+[frontier_explorer-1] [INFO] [1798465735.682184908] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465761.937540545] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(6.73, 6.12), dispatch=(6.66, 6.16), size=24
+[frontier_explorer-1] [INFO] [1798465761.937763765] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465771.922034652] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(7.77, 6.21), dispatch=(7.66, 6.36), size=54
+[frontier_explorer-1] [INFO] [1798465771.922265501] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465781.907968588] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.02, 6.42), dispatch=(8.31, 6.56), size=18
+[frontier_explorer-1] [INFO] [1798465781.908213611] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465785.508653203] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465785.573072495] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.06, 7.74), dispatch=(8.11, 7.71), size=22
+[frontier_explorer-1] [INFO] [1798465785.573362936] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465791.624050089] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465791.678203830] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(8.15, -0.64), dispatch=(8.21, -0.64), size=89
+[frontier_explorer-1] [INFO] [1798465791.678772259] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465825.879152494] [frontier_explorer]: Frontier goal reached
+[frontier_explorer-1] [INFO] [1798465825.949643671] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(13.33, -1.03), dispatch=(13.26, -1.29), size=69
+[frontier_explorer-1] [INFO] [1798465825.949834953] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465866.971708146] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(13.33, -1.09), dispatch=(13.31, -0.59), size=63
+[frontier_explorer-1] [INFO] [1798465866.971962931] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465871.915621425] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(13.93, -1.09), dispatch=(14.11, -0.79), size=64
+[frontier_explorer-1] [INFO] [1798465871.915860256] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [INFO] [1798465876.908655232] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(14.69, -1.06), dispatch=(14.81, -0.74), size=92
+[frontier_explorer-1] [INFO] [1798465876.908839638] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.419423120] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.497572991] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.497818284] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.658410437] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.658756583] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.658962884] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.709494428] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.709929406] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.710189741] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.760660934] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.761127569] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.761350478] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.811755383] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.812129191] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.812300077] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.862995300] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.863418888] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.863659570] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465877.914461460] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465877.967754968] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465877.968137441] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.018707272] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.019021345] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.019223176] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.069762936] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.070037993] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.070271827] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.120782273] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.121193094] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.121488153] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.172049678] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.172508736] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.172757079] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.223183028] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.223467009] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.223854202] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.264279227] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.264667061] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.264897352] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.315352397] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.315866130] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.316112640] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.366638284] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.366976756] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.367154392] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.417540962] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.417819713] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.417975635] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.468448754] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.468833266] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.469037643] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.519540288] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.573742047] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.574037206] [frontier_explorer]: Frontier goal accepted
+[frontier_explorer-1] [WARN] [1798465878.624650900] [frontier_explorer]: frontier finished with status STATUS_ABORTED (6), error_code=102, error_msg=''
+[frontier_explorer-1] [INFO] [1798465878.681106032] [frontier_explorer]: Sending frontier goal (mrtsp): frontier reference=(15.27, -1.09), dispatch=(15.26, -0.89), size=67
+[frontier_explorer-1] [INFO] [1798465878.681389069] [frontier_explorer]: Frontier goal accepted

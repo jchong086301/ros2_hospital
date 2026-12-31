@@ -1,0 +1,9 @@
+build/
+install/
+log/
+bags/
+scripts/Figures/
+*.db3
+*.mcap
+__pycache__/
+*.pyc

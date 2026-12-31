@@ -1,0 +1,30 @@
+Trial: N9_M3
+
+== Timing ==
+Bag recording Duration (s): 131.82
+
+== Odometry ==
+Odom samples: 6591
+Path length from bag (m): 31.20
+Peak speed from bag (m/s): 0.26
+Path length from CSV (m): 31.08
+
+== Split Mission Metrics ==
+Outbound duration (s): 69.37
+Outbound path length (m): 15.70
+Destination pause duration (s): 5.00
+Return duration (s): 66.08
+Return path length (m): 15.47
+Total mission duration (s): 140.45
+Total mission path length (m): 31.17
+
+== Map ==
+Map resolution (m/cell): 0.0500
+Free area (m^2): 213.60 (61.84%)
+Occupied area (m^2): 17.27 (5.00%)
+Known area (m^2): 230.87
+Unknown proportion (%): 33.16
+
+== Events ==
+Recoveries (from /behavior_tree_log): 0
+Approx collision /rosout hits: 0

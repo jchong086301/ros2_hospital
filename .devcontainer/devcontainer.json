@@ -1,0 +1,31 @@
+{
+  "name": "ROS 2 Jazzy TurtleBot3",
+  "image": "ros2-jazzy-tb3:latest",
+  "workspaceFolder": "/ros2_ws_2",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/ros2_ws_2,type=bind",
+  "runArgs": [
+    "--gpus", "all",
+    "--net=host",
+    "--privileged"
+  ],
+  "containerEnv": {
+    "DISPLAY": "${localEnv:DISPLAY}",
+    "NVIDIA_DRIVER_CAPABILITIES": "all",
+    "ROS_DOMAIN_ID": "30"
+  },
+  "mounts": [
+    "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind",
+    "source=${localWorkspaceFolder}/../ros2_ws,target=/ros2_ws,type=bind,readonly"
+  ],
+  "initializeCommand": "xhost +local:docker",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-iot.vscode-ros",
+        "ms-python.python",
+        "ms-vscode.cpptools",
+        "twxs.cmake"
+      ]
+    }
+  }
+}

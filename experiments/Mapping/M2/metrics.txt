@@ -1,0 +1,27 @@
+Trial: M2
+
+== Timing ==
+Bag recording Duration (s): 844.57
+
+== Odometry ==
+Odom samples: 42229
+Path length from bag (m): 194.11
+Peak speed from bag (m/s): 0.58
+Path length from CSV (m): 174.15
+
+== Map ==
+Map resolution (m/cell): 0.0500
+Free area (m^2): 213.69 (62.04%)
+Occupied area (m^2): 17.65 (5.12%)
+Known area (m^2): 231.33
+Unknown proportion (%): 32.84
+
+== Events ==
+Recoveries (from /behavior_tree_log): 0
+Approx collision /rosout hits: 5
+
+== Frontier (from frontier.log) ==
+dispatched: 106
+reached: 78
+canceled: 0
+completed: True

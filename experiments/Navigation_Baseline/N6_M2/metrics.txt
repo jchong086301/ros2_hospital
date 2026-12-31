@@ -1,0 +1,30 @@
+Trial: N6_M2
+
+== Timing ==
+Bag recording Duration (s): 125.26
+
+== Odometry ==
+Odom samples: 6263
+Path length from bag (m): 30.30
+Peak speed from bag (m/s): 0.26
+Path length from CSV (m): 29.92
+
+== Split Mission Metrics ==
+Outbound duration (s): 66.18
+Outbound path length (m): 15.02
+Destination pause duration (s): 5.00
+Return duration (s): 64.97
+Return path length (m): 15.23
+Total mission duration (s): 136.15
+Total mission path length (m): 30.26
+
+== Map ==
+Map resolution (m/cell): 0.0500
+Free area (m^2): 213.69 (62.04%)
+Occupied area (m^2): 17.65 (5.12%)
+Known area (m^2): 231.33
+Unknown proportion (%): 32.84
+
+== Events ==
+Recoveries (from /behavior_tree_log): 0
+Approx collision /rosout hits: 0

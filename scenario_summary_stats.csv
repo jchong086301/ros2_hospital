@@ -1,0 +1,7 @@
+,Total mission duration (s),Total mission duration (s),Outbound duration (s),Outbound duration (s),Return duration (s),Return duration (s),Path length from CSV (m),Path length from CSV (m),Peak speed from bag (m/s),Peak speed from bag (m/s),Recoveries (from /behavior_tree_log),Recoveries (from /behavior_tree_log),Approx collision /rosout hits,Approx collision /rosout hits
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Scenario,,,,,,,,,,,,,,
+LiDAR_Camera,183.93,14.68,76.3,1.2,102.64,13.93,35.64,0.17,0.26,0.0,0.0,0.0,0.0,0.0
+Navigation_Baseline,136.76,1.12,66.77,0.5,64.99,0.96,30.14,0.13,0.26,0.0,0.0,0.0,0.0,0.0
+Navigation_Dynamic,152.62,1.37,77.05,1.01,70.57,0.85,33.38,0.2,0.26,0.0,0.0,0.0,0.0,0.0
+Navigation_Static,140.66,1.96,69.45,2.03,66.21,0.4,31.09,0.14,0.26,0.0,0.0,0.0,0.0,0.0
