@@ -24,12 +24,14 @@ python3 /ros2_hospital/scripts/run_mapping.py 1
 
 * **Output:** Saved under `/ros2_hospital/experiments/Mapping/M{index}`
 
-Note: To run under the same integer again, delete the entire folder first, otherwise it will show error.
+Note: To run under the same integer again, delete the entire folder first, otherwise it will show error. Automatically produces the map with robot path and metrics in respective folders.
 
 Change world map:
 1. Place SDF file in ros2_hospital/src/hospital_robot/worlds
 2. Go to ros2_hospital/src/hospital_robot/launch/hospital_world.launch.py
 3. Go to section 5, replace 'hospital_word.sdf' with other sdf
+
+
 
 ## 3. Run Navigation
 Run the navigation script by specifying the **scenario**, **saved map**, and **trial index**:
@@ -61,7 +63,7 @@ python3 /ros2_hospital/scripts/run_navigation.py --scenario LC --map M1 --index 
 
 * **Output:** Saved under `/ros2_hospital/experiments/{Navigation_Scenario_Type}/{index_map}`
 
-Note: To run under the same scenario/map/integer combination again, delete the entire folder first, otherwise it will show error.
+Note: To run under the same scenario/map/integer combination again, delete the entire folder first, otherwise it will show error. Automatically produces the map with robot path and metrics in respective folders.
 
 Change world map:
 1. Place SDF file in ros2_hospital/src/hospital_robot/worlds
