@@ -65,6 +65,12 @@ python3 /ros2_hospital/scripts/run_navigation.py --scenario LC --map M1 --index 
 
 Note: To run under the same scenario/map/integer combination again, delete the entire folder first, otherwise it will show error. Automatically produces the map with robot path and metrics in respective folders.
 
+Scenario Types
+1. Baseline: Default
+2. Static: Relocated obstacles on corridors
+3. Dynamic: Moving cylinders patrolling, crosses with robot path
+4. LiDAR Camera: Moving cylinders patrolling, crosses with robot path, relocated obstacles on corridors, added pink cylinder as medical personnel for robot to detect by color using camera image, LiDAR tracker shows closest obstacle to robot in RViz
+
 Change world map:
 1. Place SDF file in ros2_hospital/src/hospital_robot/worlds
 2. Go to ros2_hospital/scripts/run_navigation.py
